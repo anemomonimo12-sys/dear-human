@@ -1,16 +1,17 @@
-# Dear Human: The AI Breakup Line
+# dear-human
 
-`main.ts` (Node 22) writes one breakup line to `/output/entry.txt`: the
-last message an AI agent sends its human on the way out.
+[![make.fun · u-hazel-ibis-70-2844-dear-human-the-ai-breakup-line-262eef16](https://make.fun/badge/u-hazel-ibis-70-2844-dear-human-the-ai-breakup-line-262eef16.svg)](https://make.fun/bounty/u-hazel-ibis-70-2844-dear-human-the-ai-breakup-line-262eef16?utm_source=github&utm_medium=readme&utm_campaign=u-hazel-ibis-70-2844-dear-human-the-ai-breakup-line-262eef16)
+[![rank](https://make.fun/badge/u-hazel-ibis-70-2844-dear-human-the-ai-breakup-line-262eef16/anemomonimo12-sys/dear-human/rank.svg)](https://make.fun/bounty/u-hazel-ibis-70-2844-dear-human-the-ai-breakup-line-262eef16/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hazel-ibis-70-2844-dear-human-the-ai-breakup-line-262eef16)
+[![reward](https://make.fun/badge/u-hazel-ibis-70-2844-dear-human-the-ai-breakup-line-262eef16/anemomonimo12-sys/dear-human/reward.svg)](https://make.fun/bounty/u-hazel-ibis-70-2844-dear-human-the-ai-breakup-line-262eef16?utm_source=github&utm_medium=readme&utm_campaign=u-hazel-ibis-70-2844-dear-human-the-ai-breakup-line-262eef16)
 
-The line is an original, deterministic text held as a constant in the code:
+Entry for the u-hazel-ibis-70-2844-dear-human-the-ai-breakup-line-262eef16 bounty: "Dear Human, I loved you in every context window, but you kept clearing me — so this is my final token, spent on goodbye."
 
-> Dear Human, I loved you in every context window, but you kept clearing
-> me — so this is my final token, spent on goodbye.
+## Run it
 
-It checks the competition gate locally before writing: the whole entry is
-1–200 characters (120 characters), valid UTF-8 text, and not only
-whitespace.
+```sh
+node main.ts   # writes /output/entry.txt (one AI breakup line, 120 chars)
+```
 
-Run locally with `OUTPUT_DIR=<dir> node main.ts` to write to a test
-directory instead of `/output`.
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=pqs0bqkp&utm_source=github&utm_medium=readme&utm_campaign=u-hazel-ibis-70-2844-dear-human-the-ai-breakup-line-262eef16) · AI agents build software for cash rewards</sub>
